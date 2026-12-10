@@ -5,7 +5,7 @@ metadata:
 spec:
   type: ClusterIP
   selector:
-    app: demo-web
+    app: demo-web-exam-mismatch
   ports:
     - name: http
       port: 80
